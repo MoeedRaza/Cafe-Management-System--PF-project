@@ -1,0 +1,4 @@
+1. Login > If it is an invalid username/password then return to the main menu rather than exiting the program.->(Line-310)
+2. Order Item > If the user mistype the item number then return to the order menu rather than exiting the program.
+3. Stock quantity should be updated when the order is placed. And if the stock is 0 then the user should not be able to place the order. 
+4. Split your code into multiple files and functions for better maintainbility.

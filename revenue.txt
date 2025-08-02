@@ -1,0 +1,28 @@
+Cappucinno 2 300 600
+Beef Burger 2 750 1500
+Margrita 1 200 200
+Patty Burger 2 250 500
+Beef Burger 2 750 1500
+Margrita 2 200 400
+Margrita 4 200 800
+Zinger Burger 2 450 900
+Cappucinno 2 300 600
+Cappucinno 3 300 900
+Beef Burger 5 750 3750
+Regular Fries 2 150 300
+Loaded Fries 2 250 500
+Beef Burger 2 750 1500
+Regular Fries 2 150 300
+Loaded Fries 2 250 500
+Fruit Juice 2 150 300
+Sandwich 2 220 440
+Mango Shake 2 180 360
+Loaded Fries 11 250 2750
+Zinger Burger 1 450 450
+Margrita 1 200 200
+Cappucinno 1 300 300
+Beef Burger 1 750 750
+Beef Burger 1 750 750
+Masala Fries 2 170 340
+Mango Shake 1 180 180
+Zinger Burger 1 450 450

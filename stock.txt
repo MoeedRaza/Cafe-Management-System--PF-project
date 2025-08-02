@@ -1,0 +1,4 @@
+BurgerBuns  255
+Potato's    100
+CoffeeBeans 150
+Mint        100
